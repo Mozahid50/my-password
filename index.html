@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Generator | JavaScript Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Generator</h1>
+
+        <div class="inputBox">
+            <input type="text" class="passBox" disabled>
+        </div>
+
+        <input type="range" min="1" max="30" value="8" class="rangeInput">
+
+        <div class="row">
+            <p>Password Length</p>
+            <span id="passLength">8</span>
+        </div>
+        
+
+         <div class="row">
+          <level for="lowercase">Include lowercase
+        Letters (a-z)</level>
+        <input type="checkbox"name="lowercase"id="lowercase">
+  
+        </div>
+        <div class="row">
+          <level for="uppercase">Include uppercase
+        Letters (a-z)</level>
+        <input type="checkbox"name="lowercase"id="uppercase">
+  
+        </div>
+
+        <div class="row">
+          <level for="numbers">Include number
+           (0-9)</level>
+        <input type="checkbox"name="numbers"id="numbers">
+  
+        </div>
+
+        <div class="row">
+          <level for="symbols">Include symbols
+         (@-*)</level>
+        <input type="checkbox"name="symbols"id="symbols">
+  
+        </div>
+        <button type="button" class="genBtn">Generate password</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
